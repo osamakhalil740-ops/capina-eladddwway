@@ -1,0 +1,24 @@
+node_modules/
+.env
+*.log
+.DS_Store
+tmp_*
+data/database/*.db
+data/embeddings/*
+logs/*.log
+.replit
+replit.nix
+package-lock.json
+
+# OS files
+Thumbs.db
+.vscode/
+.idea/
+
+# Test files
+coverage/
+.nyc_output/
+
+# Build files
+dist/
+build/
